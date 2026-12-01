@@ -1,0 +1,56 @@
+{
+  "checkpoint": "checkpoints/model_15000.pt",
+  "checkpoint_sha256": "64cd4ff131186f8148dc09b71f943c9c584eb9d9f35a235ea6a6b145963846ca",
+  "training_iterations": 15000,
+  "physics": "Isaac Lab / PhysX",
+  "device": "cuda:0",
+  "physics_dt_s": 0.005,
+  "policy_dt_s": 0.02,
+  "command_mps": 0.8,
+  "seed": 1,
+  "fixed_latency_s": 0.01,
+  "friction": 1.0,
+  "random_pushes": false,
+  "observation_noise": false,
+  "automatic_resets": false,
+  "foot_order": [
+    "FL",
+    "FR",
+    "RL",
+    "RR"
+  ],
+  "joint_order": [
+    "FL_hip_joint",
+    "FL_thigh_joint",
+    "FL_calf_joint",
+    "FR_hip_joint",
+    "FR_thigh_joint",
+    "FR_calf_joint",
+    "RL_hip_joint",
+    "RL_thigh_joint",
+    "RL_calf_joint",
+    "RR_hip_joint",
+    "RR_thigh_joint",
+    "RR_calf_joint"
+  ],
+  "metrics": {
+    "duration_s": 12.0,
+    "forward_displacement_m": 9.84295654296875,
+    "lateral_displacement_m": 0.4279326796531677,
+    "mean_world_forward_mps": 0.8202463785807291,
+    "steady_mean_body_forward_mps": 0.8326808214187622,
+    "min_base_height_m": 0.31837478280067444,
+    "max_tilt_deg": 4.292768955230713,
+    "first_task_termination_s": null,
+    "diagonal_only_support_fraction": 1.0,
+    "fl_rr_only_fraction": 0.5208711433756806,
+    "fr_rl_only_fraction": 0.4791288566243194,
+    "diagonal_switches": 44,
+    "foot_support_fraction": {
+      "FL": 0.5208711433756806,
+      "FR": 0.4791288566243194,
+      "RL": 0.4791288566243194,
+      "RR": 0.5208711433756806
+    }
+  }
+}

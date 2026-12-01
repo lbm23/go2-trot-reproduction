@@ -1,0 +1,188 @@
+[
+  {
+    "name": "Actor独立起停",
+    "n": 10,
+    "counts": {
+      "remained_upright": 10,
+      "handover_pass": 0,
+      "cruise_pass": 0,
+      "stop_pass": 10,
+      "complete_pass": 0
+    },
+    "metrics": {
+      "cruise_forward_mean_mps": {
+        "mean": 0.23747474861114237,
+        "min": 0.23745655513958858,
+        "max": 0.23749045242160752
+      },
+      "cruise_speed_rmse_mps": {
+        "mean": 0.16304050651419838,
+        "min": 0.16302491769559369,
+        "max": 0.16305830250711542
+      },
+      "cruise_diagonal_fraction": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "cruise_switches": {
+        "mean": 19.0,
+        "min": 19,
+        "max": 19
+      },
+      "rest_planar_rms_mps": {
+        "mean": 0.0011334100870527813,
+        "min": 0.001132637419046067,
+        "max": 0.0011339064143013262
+      },
+      "rest_max_excursion_m": {
+        "mean": 0.0025656380637531432,
+        "min": 0.0025633945951348603,
+        "max": 0.002567073741886852
+      },
+      "rest_four_feet_fraction": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "max_tilt_deg": {
+        "mean": 10.272583609403238,
+        "min": 10.068765752264705,
+        "max": 10.627552567788406
+      },
+      "handover_max_target_step_rad": {
+        "mean": 0.4561925161629915,
+        "min": 0.43466442823410034,
+        "max": 0.5015116073191166
+      },
+      "handover_zero_command_max_excursion_m": {
+        "mean": 0.027394486125157852,
+        "min": 0.023808448194855503,
+        "max": 0.029765960440578696
+      },
+      "handover_zero_command_peak_planar_mps": {
+        "mean": 0.1562864780153598,
+        "min": 0.15135669902946264,
+        "max": 0.1627486129799736
+      },
+      "cruise_max_target_step_rad": {
+        "mean": 0.8759627729654312,
+        "min": 0.8757586479187012,
+        "max": 0.8761594891548157
+      },
+      "max_requested_joint_limit_excess_rad": {
+        "mean": 0.36092702604293814,
+        "min": 0.343138246307373,
+        "max": 0.38244667507171626
+      },
+      "peak_abs_torque_Nm": {
+        "mean": 25.441592738901555,
+        "min": 25.09927964521471,
+        "max": 25.9099403692261
+      },
+      "end_forward_m": {
+        "mean": 1.548725043631468,
+        "min": 1.539749129286027,
+        "max": 1.556494826219863
+      },
+      "end_side_m": {
+        "mean": -0.054856688397211494,
+        "min": -0.06902481080879594,
+        "max": -0.031193426533644153
+      }
+    }
+  },
+  {
+    "name": "限位与平滑接管",
+    "n": 10,
+    "counts": {
+      "remained_upright": 10,
+      "handover_pass": 10,
+      "cruise_pass": 0,
+      "stop_pass": 10,
+      "complete_pass": 0
+    },
+    "metrics": {
+      "cruise_forward_mean_mps": {
+        "mean": 0.23288726371954205,
+        "min": 0.2327964286397351,
+        "max": 0.2331052697674271
+      },
+      "cruise_speed_rmse_mps": {
+        "mean": 0.16764517499727444,
+        "min": 0.16743483430662573,
+        "max": 0.1677349648467414
+      },
+      "cruise_diagonal_fraction": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "cruise_switches": {
+        "mean": 19.0,
+        "min": 19,
+        "max": 19
+      },
+      "rest_planar_rms_mps": {
+        "mean": 0.0010629898369970824,
+        "min": 0.0010608687274218857,
+        "max": 0.0010646260429478958
+      },
+      "rest_max_excursion_m": {
+        "mean": 0.0022737211374947433,
+        "min": 0.0022665574102708726,
+        "max": 0.0022792379058140712
+      },
+      "rest_four_feet_fraction": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "max_tilt_deg": {
+        "mean": 10.794969367583874,
+        "min": 10.474558500700455,
+        "max": 11.210280036865697
+      },
+      "handover_max_target_step_rad": {
+        "mean": 0.10000000000000009,
+        "min": 0.10000000000000009,
+        "max": 0.10000000000000009
+      },
+      "handover_zero_command_max_excursion_m": {
+        "mean": 0.05862527700569359,
+        "min": 0.054316947741375535,
+        "max": 0.07135428795034134
+      },
+      "handover_zero_command_peak_planar_mps": {
+        "mean": 0.2392826849077164,
+        "min": 0.2147098527100766,
+        "max": 0.2775060076057346
+      },
+      "cruise_max_target_step_rad": {
+        "mean": 0.8814448684453964,
+        "min": 0.8793439865112305,
+        "max": 0.8832609057426453
+      },
+      "max_requested_joint_limit_excess_rad": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "peak_abs_torque_Nm": {
+        "mean": 19.641097999600007,
+        "min": 19.311601300059444,
+        "max": 19.86599102463918
+      },
+      "end_forward_m": {
+        "mean": 1.4906440039740443,
+        "min": 1.4631535248600365,
+        "max": 1.5454150588373121
+      },
+      "end_side_m": {
+        "mean": 0.06589306269326664,
+        "min": 0.0343951480031665,
+        "max": 0.105099640283887
+      }
+    }
+  }
+]

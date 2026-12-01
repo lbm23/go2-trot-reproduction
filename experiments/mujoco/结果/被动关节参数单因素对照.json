@@ -1,0 +1,50 @@
+[
+  {
+    "varied": "baseline",
+    "original": null,
+    "alternative": null,
+    "pose": "P01",
+    "cruise_mps": 0.23281238122428552,
+    "speed_rmse_mps": 0.16771869380037166,
+    "stopped": true,
+    "first_base_contact_s": null,
+    "diagonal_fraction": 1.0,
+    "effective_target_limit_excess_rad": 0.0
+  },
+  {
+    "varied": "dof_frictionloss",
+    "original": 0.2,
+    "alternative": 0,
+    "pose": "P01",
+    "cruise_mps": 0.2533104281177245,
+    "speed_rmse_mps": 0.1475310594482069,
+    "stopped": true,
+    "first_base_contact_s": null,
+    "diagonal_fraction": 1.0,
+    "effective_target_limit_excess_rad": 0.0
+  },
+  {
+    "varied": "dof_damping",
+    "original": 0.1,
+    "alternative": 0,
+    "pose": "P01",
+    "cruise_mps": 0.24258021216869574,
+    "speed_rmse_mps": 0.15807254161461728,
+    "stopped": true,
+    "first_base_contact_s": null,
+    "diagonal_fraction": 1.0,
+    "effective_target_limit_excess_rad": 0.0
+  },
+  {
+    "varied": "dof_armature",
+    "original": 0.01,
+    "alternative": 0,
+    "pose": "P01",
+    "cruise_mps": 0.2643058398846441,
+    "speed_rmse_mps": 0.13680565691095495,
+    "stopped": true,
+    "first_base_contact_s": null,
+    "diagonal_fraction": 1.0,
+    "effective_target_limit_excess_rad": 0.0
+  }
+]

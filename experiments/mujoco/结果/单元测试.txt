@@ -1,0 +1,13 @@
+test_checkpoint_reproduces_recorded_start_stop (test_closed_loop.StartStopTests.test_checkpoint_reproduces_recorded_start_stop) ... ok
+test_cross_engine_speed_window_excludes_ramps_and_uses_forward_component (test_closed_loop.StartStopTests.test_cross_engine_speed_window_excludes_ramps_and_uses_forward_component) ... ok
+test_default_pd_stands_and_positive_ground_forces_support_its_weight (test_closed_loop.StartStopTests.test_default_pd_stands_and_positive_ground_forces_support_its_weight) ... ok
+test_diagonal_switches_exclude_four_foot_support (test_closed_loop.StartStopTests.test_diagonal_switches_exclude_four_foot_support) ... ok
+test_envelope (test_closed_loop.StartStopTests.test_envelope) ... ok
+test_frame_matches_training_fields (test_closed_loop.StartStopTests.test_frame_matches_training_fields) ... ok
+test_guard_clamps_joint_targets_and_slew_during_takeover (test_closed_loop.StartStopTests.test_guard_clamps_joint_targets_and_slew_during_takeover) ... ok
+test_imu_axes_and_motor_mapping (test_closed_loop.StartStopTests.test_imu_axes_and_motor_mapping) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.353s
+
+OK

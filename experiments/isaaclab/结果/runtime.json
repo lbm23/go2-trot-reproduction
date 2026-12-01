@@ -1,0 +1,53 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": "checkpoints/model_10000.pt",
+      "sha256": "6a320ff2b46607e145527787832990eb833ab08f2f13b38855886fb388939f62",
+      "updates": 10001,
+      "run": "runs/20261201T094719Z-go2-trot-full",
+      "num_envs": 20,
+      "env_spacing_m": 32.0,
+      "seconds": 20.0,
+      "dt": 0.02,
+      "physics_dt": 0.005,
+      "torch": "2.7.0+cu128",
+      "python": "3.11.18",
+      "isaaclab": "2.3.0",
+      "gpu": "NVIDIA GeForce RTX 5090",
+      "friction": 1.0,
+      "delay_s": 0.01,
+      "seed_globals": 314159,
+      "random_pushes": false,
+      "observation_noise": false,
+      "automatic_resets": false,
+      "action_mode": "deterministic actor mean, unmodified Go2 delayed PD and PhysX",
+      "poses_sha256": "699b1b8d686982ba11d43e70e41565464382050bf921dde4150274dd6b959f30"
+    },
+    {
+      "checkpoint": "checkpoints/model_15000.pt",
+      "sha256": "64cd4ff131186f8148dc09b71f943c9c584eb9d9f35a235ea6a6b145963846ca",
+      "updates": 15000,
+      "run": "runs/20261201T094719Z-go2-trot-full",
+      "num_envs": 20,
+      "env_spacing_m": 32.0,
+      "seconds": 20.0,
+      "dt": 0.02,
+      "physics_dt": 0.005,
+      "torch": "2.7.0+cu128",
+      "python": "3.11.18",
+      "isaaclab": "2.3.0",
+      "gpu": "NVIDIA GeForce RTX 5090",
+      "friction": 1.0,
+      "delay_s": 0.01,
+      "seed_globals": 314159,
+      "random_pushes": false,
+      "observation_noise": false,
+      "automatic_resets": false,
+      "action_mode": "deterministic actor mean, unmodified Go2 delayed PD and PhysX",
+      "poses_sha256": "699b1b8d686982ba11d43e70e41565464382050bf921dde4150274dd6b959f30"
+    }
+  ],
+  "pairs_verified": 20,
+  "trial_count": 40,
+  "samples_per_trial": 1001
+}

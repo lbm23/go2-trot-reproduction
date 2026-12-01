@@ -1,0 +1,14 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+training/** -text
+*.docx binary
+*.pptx binary
+*.pdf binary
+*.pt binary
+*.onnx binary
+*.mp4 binary
+*.npz binary
+*.zip binary
+*.png binary
+*.jpg binary

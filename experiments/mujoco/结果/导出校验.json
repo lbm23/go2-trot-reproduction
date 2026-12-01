@@ -1,0 +1,24 @@
+{
+  "checkpoint": "checkpoints/model_15000.pt",
+  "checkpoint_sha256": "64cd4ff131186f8148dc09b71f943c9c584eb9d9f35a235ea6a6b145963846ca",
+  "task_bundle_sha256": "36ef7228191f9149f5d09589c8053589c7eec4dce71fc9d731e224366652308e",
+  "export_updates": 15000,
+  "input": "[batch,470] float32",
+  "output": "[batch,12] float32, raw deterministic joint actions",
+  "architecture": [
+    470,
+    512,
+    256,
+    128,
+    12
+  ],
+  "activation": "ELU",
+  "opset": 17,
+  "torch": "2.7.0+cu128",
+  "onnx": "1.17.0",
+  "actor_parameters": 406924,
+  "onnx_sha256": "88eaa4314f75c8de310a84c4157d1d554e3f6ef5d9c6e2b101d3b0b4011d53f5",
+  "torchscript_sha256": "70d041a34b11a685eaf9cb3fc139cb4fa1d614aeb22b8b36a58256cd0a9246eb",
+  "torchscript_probe_max_abs_error": 0.0,
+  "n_probes": 256
+}

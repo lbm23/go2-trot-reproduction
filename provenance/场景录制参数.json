@@ -1,0 +1,70 @@
+{
+  "training_iterations": 5001,
+  "checkpoint": "runs/20261201T094719Z-go2-trot-full/training/model_5000.pt",
+  "checkpoint_sha256": "190a033a13db39aefda0dd3b9f24cbabe695d8ea983233c8a560903ab965c0ba",
+  "seed": 1,
+  "physics": "cuda:1",
+  "policy": "sampled training actions",
+  "envs": 4096,
+  "rows": 64,
+  "columns": 64,
+  "spacing_m": 3.0,
+  "recorded_envs": 64,
+  "fps": 25,
+  "seconds": 6.0,
+  "all_pose_steps": [
+    0,
+    54,
+    122,
+    250,
+    300
+  ],
+  "sim_step_seconds": 0.02,
+  "joints": [
+    "FL_hip_joint",
+    "FL_thigh_joint",
+    "FL_calf_joint",
+    "FR_hip_joint",
+    "FR_thigh_joint",
+    "FR_calf_joint",
+    "RL_hip_joint",
+    "RL_thigh_joint",
+    "RL_calf_joint",
+    "RR_hip_joint",
+    "RR_thigh_joint",
+    "RR_calf_joint"
+  ],
+  "joint_order_isaac": [
+    "FL_hip_joint",
+    "FR_hip_joint",
+    "RL_hip_joint",
+    "RR_hip_joint",
+    "FL_thigh_joint",
+    "FR_thigh_joint",
+    "RL_thigh_joint",
+    "RR_thigh_joint",
+    "FL_calf_joint",
+    "FR_calf_joint",
+    "RL_calf_joint",
+    "RR_calf_joint"
+  ],
+  "floor_size_m": [
+    1000,
+    1000,
+    0.1
+  ],
+  "world_extent_xy": [
+    -94.5,
+    94.5,
+    -94.5,
+    94.5
+  ],
+  "foot_order": [
+    "FL",
+    "FR",
+    "RL",
+    "RR"
+  ],
+  "noise": true,
+  "automatic_resets": true
+}

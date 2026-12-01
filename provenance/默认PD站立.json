@@ -1,0 +1,107 @@
+{
+  "device": "cuda:0",
+  "kp": 20.0,
+  "kd": 0.5,
+  "control_dt_s": 0.02,
+  "self_collisions": true,
+  "joint_names": [
+    "FL_hip_joint",
+    "FL_thigh_joint",
+    "FL_calf_joint",
+    "FR_hip_joint",
+    "FR_thigh_joint",
+    "FR_calf_joint",
+    "RL_hip_joint",
+    "RL_thigh_joint",
+    "RL_calf_joint",
+    "RR_hip_joint",
+    "RR_thigh_joint",
+    "RR_calf_joint"
+  ],
+  "trials": {
+    "default_nominal": {
+      "first_body_contact_s": null,
+      "first_foot_contact_s": 0.14,
+      "final_height_m": 0.24662595987319946,
+      "max_tilt_deg": 14.124654769897461,
+      "max_tilt_first_0p3s_deg": 14.124654769897461,
+      "four_feet_fraction_after_1s": 1.0,
+      "max_abs_force_z_feet_above_5cm_n": 0.0,
+      "mean_total_upward_force_after_1s_n": 142.19195556640625,
+      "max_abs_requested_torque_nm": 18.84955406188965,
+      "max_abs_applied_torque_nm": 18.84955406188965,
+      "torque_discrepancy_nm": 0.0
+    },
+    "default_perturbed": {
+      "first_body_contact_s": null,
+      "first_foot_contact_s": 0.14,
+      "final_height_m": 0.24955376982688904,
+      "max_tilt_deg": 13.99936294555664,
+      "max_tilt_first_0p3s_deg": 13.99936294555664,
+      "four_feet_fraction_after_1s": 1.0,
+      "max_abs_force_z_feet_above_5cm_n": 0.0,
+      "mean_total_upward_force_after_1s_n": 141.04112243652344,
+      "max_abs_requested_torque_nm": 19.242658615112305,
+      "max_abs_applied_torque_nm": 19.242658615112305,
+      "torque_discrepancy_nm": 0.0
+    },
+    "stronger_perturbed": {
+      "first_body_contact_s": null,
+      "first_foot_contact_s": 0.14,
+      "final_height_m": 0.30969512462615967,
+      "max_tilt_deg": 3.792353391647339,
+      "max_tilt_first_0p3s_deg": 3.792353391647339,
+      "four_feet_fraction_after_1s": 1.0,
+      "max_abs_force_z_feet_above_5cm_n": 0.0,
+      "mean_total_upward_force_after_1s_n": 169.59384155273438,
+      "max_abs_requested_torque_nm": 35.54999923706055,
+      "max_abs_applied_torque_nm": 35.54999923706055,
+      "torque_discrepancy_nm": 0.0
+    },
+    "pulse": {
+      "first_body_contact_s": null,
+      "first_foot_contact_s": 0.34,
+      "final_height_m": 0.2696226239204407,
+      "max_tilt_deg": 26.07616424560547,
+      "max_tilt_first_0p3s_deg": 0.7470341920852661,
+      "four_feet_fraction_after_1s": 1.0,
+      "max_abs_force_z_feet_above_5cm_n": 0.0,
+      "mean_total_upward_force_after_1s_n": 127.7247543334961,
+      "max_abs_requested_torque_nm": 28.88909149169922,
+      "max_abs_applied_torque_nm": 28.88909149169922,
+      "torque_discrepancy_nm": 0.0
+    },
+    "pulse_control": {
+      "first_body_contact_s": null,
+      "first_foot_contact_s": 0.34,
+      "final_height_m": 0.25384896993637085,
+      "max_tilt_deg": 25.694564819335938,
+      "max_tilt_first_0p3s_deg": 0.0,
+      "four_feet_fraction_after_1s": 1.0,
+      "max_abs_force_z_feet_above_5cm_n": 0.0,
+      "mean_total_upward_force_after_1s_n": 130.8201904296875,
+      "max_abs_requested_torque_nm": 28.843103408813477,
+      "max_abs_applied_torque_nm": 28.843103408813477,
+      "torque_discrepancy_nm": 0.0
+    }
+  },
+  "pulse": {
+    "joint": "FL_thigh_joint",
+    "max_joint_delta_rad": 0.2443254590034485,
+    "max_velocity_delta_rad_s": 4.047754287719727
+  },
+  "effort_limits_by_joint_nm": [
+    23.700000762939453,
+    23.700000762939453,
+    35.54999923706055,
+    23.700000762939453,
+    23.700000762939453,
+    35.54999923706055,
+    23.700000762939453,
+    23.700000762939453,
+    35.54999923706055,
+    23.700000762939453,
+    23.700000762939453,
+    35.54999923706055
+  ]
+}
